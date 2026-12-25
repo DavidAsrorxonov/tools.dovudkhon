@@ -3,6 +3,7 @@ import { LanguageName } from "./linguist";
 export type ToolLinks = {
   github?: string;
   npm?: string;
+  crates?: string;
   website?: string;
   extension?: string;
 };
